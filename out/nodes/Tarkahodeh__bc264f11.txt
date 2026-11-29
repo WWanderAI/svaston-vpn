@@ -1,1 +1,0 @@
-vless://49256b8d-83c0-5553-8b15-62b2a7a3c6f0@x.zahar.top:443?path=/websocket?ed=2560&security=tls&encryption=none&insecure=1&host=x.zahar.top&fp=chrome&type=ws&allowInsecure=1&sni=x.zahar.top#@Tarkahodeh
