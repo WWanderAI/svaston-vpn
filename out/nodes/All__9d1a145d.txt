@@ -1,1 +1,0 @@
-vless://a30d9de0de3eb23027539877737a9b53@69.46.46.71:443?path=/ws/a30d9de0de3eb23027539877737a9b53&security=tls&alpn=http/1.1&encryption=none&host=app-ec2116-a56b8b-production.up.railway.app&fp=chrome&type=ws&sni=app-ec2116-a56b8b-production.up.railway.app#All

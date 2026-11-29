@@ -1,1 +1,0 @@
-vless://bc591bd5-3fc9-9f3e-b194-939100000004@a2c.ir:443?security=tls&type=ws&path=%2Fsync&host=flow-turbo-727.deloy10120.workers.dev&sni=flow-turbo-727.deloy10120.workers.dev&fp=chrome#CA
