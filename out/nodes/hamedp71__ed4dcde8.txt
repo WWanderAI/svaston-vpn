@@ -1,1 +1,0 @@
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?type=ws&security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http/1.1&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&path=/#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC
