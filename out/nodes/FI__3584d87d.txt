@@ -1,0 +1,1 @@
+vless://21b483a0-7463-48a5-b586-b45c75746bfe@212.87.222.53:443?flow=xtls-rprx-vision&fp=firefox&pbk=QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk&security=reality&sid=c47890ee1df3f1a8&sni=2988fct.fi19.h1clayd.shop&spx=%2Fv%2F7zpcwottodxve&type=tcp#FI

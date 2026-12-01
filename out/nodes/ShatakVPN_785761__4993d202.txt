@@ -1,1 +1,0 @@
-vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&encryption=none&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&headerType=none&fp=chrome&spx=/M3krW2UmQnh59rW&type=tcp&flow=xtls-rprx-vision&sni=www.amd.com&sid=99d2b87fbd#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20785761

@@ -1,1 +1,0 @@
-vless://b8875d59-7568-4041-829a-cc6c82b70022@test.ghwhdr51.workers.dev:443?encryption=none&fp=chrome&security=tls&type=ws#%3E%3E%40oneclickvpnkeys%3A%3AUS

@@ -1,0 +1,1 @@
+vless://7c89d64c-5e6d-4c25-ba54-97ae754ebb33@rial-ge2.torshikhoone.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=tgju.org&fp=chrome&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&sid=b1c9c3d3cc3b662b&type=tcp&headerType=none#@VPsave
