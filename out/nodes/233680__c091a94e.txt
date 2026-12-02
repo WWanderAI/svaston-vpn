@@ -1,1 +1,0 @@
-vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&type=ws&security=tls&sni=ferncrest.gerqix.online&fp=chrome&alpn=http/1.1&path=/api/de1/stream&host=bookend.filnex.baby#🇷🇺233680
