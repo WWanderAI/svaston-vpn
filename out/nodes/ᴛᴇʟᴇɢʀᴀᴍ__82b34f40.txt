@@ -1,0 +1,1 @@
+vless://9c4e7a21-3f6d-4b8e-9a2c-5d7f1e8b3a6d@wallweb-c01-o7kplz.cranl.net:443?encryption=none&fp=chrome&host=wallweb-c01-o7kplz.cranl.net&path=/vless&security=tls&sni=wallweb-c01-o7kplz.cranl.net&type=ws#ᴛᴇʟᴇɢʀᴀᴍ

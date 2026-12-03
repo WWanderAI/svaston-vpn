@@ -1,1 +1,0 @@
-vless://d42a92ef-291e-b30a-477c-ed118cae889a@multipanel-production-c545.up.railway.app:443?encryption=none&security=tls&sni=multipanel-production-c545.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&path=/ws/d42a92ef-291e-b30a-477c-ed118cae889a&host=multipanel-production-c545.up.railway.app#کانال

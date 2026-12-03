@@ -1,1 +1,0 @@
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31.77.13.2:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=I935dNNphFajETA83ynOilN61A0RRgzoZFF-6pZSu3Q&security=reality&sid=afd0d3b703f1ed70&sni=lesson67.schoolpizorbz.xyz&type=tcp#NL
