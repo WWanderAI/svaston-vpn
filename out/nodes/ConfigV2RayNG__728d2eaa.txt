@@ -1,1 +1,0 @@
-vless://527f6910-3c0e-42e2-906a-d6a56af5e646@93.126.27.64:443?security=reality&encryption=none&pbk=t1-e62MDaltsg1KdH11lcYdTFqQm0Q9n6i6pZqrpm3s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=0f62b6cb#@ConfigV2RayNG

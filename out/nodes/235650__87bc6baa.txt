@@ -1,1 +1,0 @@
-vless://5ad06f07-dffc-4489-ad80-cad37cf92131@y2wh6v.salamatradio.net:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.mozilla.org&fp=chrome&pbk=Um2DEwDkZRQboYGov-IChhlWbKRmQ1P8B2FVEcTrzUE&sid=e8d7e3da0692598d&type=tcp&headerType=none#🇩🇪235650
