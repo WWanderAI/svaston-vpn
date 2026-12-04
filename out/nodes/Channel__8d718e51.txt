@@ -1,1 +1,0 @@
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31.77.9.66:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lesson36.schoolpizorbz.xyz&fp=chrome&pbk=Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM&sid=db0ba51484982eb2&type=tcp&headerType=none#Channel
