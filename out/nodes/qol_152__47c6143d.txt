@@ -1,1 +1,0 @@
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@13.141.36.94:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=e293c7t.us3.h1clayd.click&fp=firefox&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&sid=449f801b009f33f4&type=tcp&headerType=none#qol_152

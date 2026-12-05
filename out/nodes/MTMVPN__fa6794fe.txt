@@ -1,0 +1,1 @@
+vless://0a2204e1-ff34-469d-bfa3-c0a6604e4986@48.102.180.149:443?security=reality&encryption=none&pbk=mLMX_KlzKDAnXwu4fMhVGegk01bI1uf9lk6Vor1HcTA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=aed729cd#MTMVPN

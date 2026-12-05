@@ -1,1 +1,0 @@
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&type=ws&host=farsnewsir.pages.dev&path=%2F&security=tls&alpn=http%2F1.1&fp=unsafe&sni=farsnewsir.pages.dev#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8
