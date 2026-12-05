@@ -1,0 +1,1 @@
+vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@fr-free.fastestrelay.com:443?encryption=none&security=tls&sni=fr-free.fastestrelay.com&fp=qq&type=ws&host=fr-free.fastestrelay.com&path=%2F700gvl#Channel%20%3A%20%40proxy_kafee

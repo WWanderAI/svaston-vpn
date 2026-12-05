@@ -1,1 +1,0 @@
-vless://b8875d59-7568-4041-829a-cc6c82b70022@104.21.62.46:443?encryption=none&fp=chrome&security=tls&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20119317
