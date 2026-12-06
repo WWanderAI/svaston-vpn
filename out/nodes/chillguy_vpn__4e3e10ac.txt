@@ -1,0 +1,1 @@
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?mode=gun&security=reality&encryption=none&pbk=IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ&fp=chrome&type=grpc&serviceName=9de69a52a650&sni=b1fca7g.pl11.hopnode.icu&sid=761e084bfa7e0c78#🔵@chillguy_vpn

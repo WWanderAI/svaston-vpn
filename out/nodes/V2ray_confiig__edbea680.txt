@@ -1,0 +1,1 @@
+vless://6260affa-b5c5-4bf5-9968-a172032ffd5d@64.188.97.65:443?security=reality&encryption=none&pbk=RQyhm3-gLNdEUyQzRKfTKnk1IdwSAmhT2vuvDQvSxgE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.siemens.com&sid=dc3d5590c06dd045#@V2ray_confiig

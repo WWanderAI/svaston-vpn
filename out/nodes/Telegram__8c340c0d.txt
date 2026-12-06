@@ -1,0 +1,1 @@
+vless://9cacc4fa-e4e5-4b5c-b18b-06f2a1bf106a@ir3.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=f88610dd#Telegram

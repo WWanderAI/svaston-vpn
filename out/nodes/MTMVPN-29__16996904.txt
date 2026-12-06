@@ -1,1 +1,0 @@
-vless://c72b9dcb-019f-4f5f-a5ec-ec449e271ef5@login-5.zanarod.pro:443?security=reality&encryption=none&pbk=UPNP-HfohtZYQ35VRxembJlIvHs4JAbzHjqQiYlzExE&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=login-5.zanarod.pro&sid=ddbb19627e2b8271#MTMVPN-29
