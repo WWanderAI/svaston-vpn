@@ -1,0 +1,1 @@
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&type=tcp&sni=www.amd.com&fp=chrome&flow=xtls-rprx-vision&sid=99d2b87fbd&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&encryption=none#US

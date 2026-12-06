@@ -1,1 +1,0 @@
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?security=reality&encryption=none&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=mcsp.67resserv67.info&sid=29455a3a790acbd0#@ConfigV2RayNG

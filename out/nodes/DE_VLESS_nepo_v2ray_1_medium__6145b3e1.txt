@@ -1,0 +1,1 @@
+vless://5f8c9ef2-d6a5-4ef2-bc68-eeef97f6b6af@49.13.27.100:443?mode=gun&security=reality&encryption=none&pbk=AQ_czQOq5paFHTJMjxD-uLklfIDCammNofaA8QggRjg&fp=firefox&spx=/&type=grpc&alpn=%40mehrosaboran&serviceName=%40ipV2Ray&sni=%2A.gsmarena.com&sid=1fefa3a0#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%20%40nepo_v2ray%20%231%20%5Bmedium%5D

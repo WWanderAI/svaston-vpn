@@ -1,0 +1,1 @@
+vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@178.107.54.36:443?encryption=none&flow=xtls-rprx-vision&pbk=oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ&security=reality&sid=be15ef12ff45&sni=api.guidalence.org&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20988881
