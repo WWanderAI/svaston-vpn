@@ -1,1 +1,0 @@
-vless://08e681c9-ab6f-4f72-8d44-c8148bca48fd@subgift6.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.haTzxQwRpfnCKsaIUQGSQEAWm9XGJhf5oNA4L_J3TTw&flow=xtls-rprx-vision&security=tls&sni=subgift6.gcorecdn.com&type=ws&host=subgift6.gcorecdn.com&path=/t.me-SubGift#Join

@@ -1,1 +1,0 @@
-vless://23fdf851-06e0-80d1-b19b-52e18a9667f4@rvg-g6qmnw.fly.dev:443?path=/ws/23fdf851-06e0-80d1-b19b-52e18a9667f4&security=tls&alpn=h2&encryption=none&insecure=0&host=rvg-g6qmnw.fly.dev&fp=chrome&type=ws&allowInsecure=0&sni=rvg-g6qmnw.fly.dev#@UnboundWave🇩🇪

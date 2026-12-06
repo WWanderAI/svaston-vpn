@@ -1,0 +1,1 @@
+vless://69635c68-7098-415e-b06e-00debdaaf111@kz.x8lab.org:443?encryption=none&security=reality&sni=static.yandex.net&fp=firefox&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&type=xhttp&path=%2Fapi%2Fv1%2Fdata&mode=auto#qol_218
