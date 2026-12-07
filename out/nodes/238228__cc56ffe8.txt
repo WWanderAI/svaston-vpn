@@ -1,1 +1,0 @@
-vless://72ab7729-bf33-4e2a-9f6d-61130d0c3ee3@usa3.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nobitex.ir&sid=9ed2fa#🇺🇸238228

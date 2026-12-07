@@ -1,0 +1,1 @@
+vless://6706e59a-a61d-4a68-b35b-48dfa50c83ed@172.67.124.224:443?encryption=none&security=tls&sni=mulaz-ahvn.fimaf-qzf4nv.workers.dev&fp=chrome&type=ws&host=mulaz-ahvn.fimaf-qzf4nv.workers.dev&path=/stream/DEVCOP/48dfa50c83ed/loc-2?ed=2048#ᴛᴇʟᴇɢʀᴀᴍ
