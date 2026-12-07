@@ -1,1 +1,0 @@
-vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?security=tls&sni=pl1.v2less.site&type=ws&host=pl1.v2less.site&path=/vless#US

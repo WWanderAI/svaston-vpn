@@ -1,1 +1,0 @@
-vless://a926fa5d-07f8-4a07-9e90-1c6f14555d8d@de-pro.mobistora.ir:443?security=reality&encryption=none&pbk=F3q_CP4Tw7d-v7-nrSk5kxPZSBeFLCM90GAxsB4nNmQ&headerType=none&fp=chrome&spx=/6f43577hy736736&type=tcp&sni=is3-ssl.mzstatic.com&sid=ebb7edbe3d80ca6a#[12162]
