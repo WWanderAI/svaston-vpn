@@ -1,0 +1,1 @@
+vless://e1034c59-c944-4a60-bdba-8f9cea0324b1@92.223.124.29:443?path=/telegram%3Fed%3D2048&security=tls&encryption=none&host=zema-brand.ir&fp=randomized&type=ws&sni=speedtest-fr5.gcore.com#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%20%40minovpnch%20%231%20%5Bfast%5D
