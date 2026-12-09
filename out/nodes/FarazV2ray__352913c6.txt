@@ -1,1 +1,0 @@
-vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@13.143.67.245:443?security=reality&encryption=none&pbk=su9BR8wuVzEIqOyGe86KUp2ZfEqSJbfOlQVhzql9xFQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.nokia.com&sid=397921f284dc112d#@FarazV2ray

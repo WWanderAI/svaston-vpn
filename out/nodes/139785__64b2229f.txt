@@ -1,0 +1,1 @@
+vless://b094c2b5-d341-192b-164d-bed33db75f40@x4g-production-efbb.up.railway.app:443?encryption=none&security=tls&type=ws&host=x4g-production-efbb.up.railway.app&path=/ws/b094c2b5-d341-192b-164d-bed33db75f40&sni=x4g-production-efbb.up.railway.app&fp=chrome&alpn=http/1.1#🇺🇸139785

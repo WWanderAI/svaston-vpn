@@ -1,0 +1,1 @@
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@5.180.52.21:443?security=reality&encryption=none&pbk=gq_un8wUeSPHK45OQX4o-gedz1F_rqU23EuOpgtzGiA&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.shelter-vpn.site&sid=5ac786612dbf9b84#MTMVPN-427

@@ -1,1 +1,0 @@
-vless://656823aa-f266-4698-b462-1c7d68076d14@presstv.com:443?encryption=none&security=tls&sni=d3cpw53jfl2hkb.cloudfront.net&fp=chrome&type=ws&host=d3cpw53jfl2hkb.cloudfront.net&path=%2F#q_004
