@@ -1,0 +1,1 @@
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=upload.plumstatic.com&fp=chrome&encryption=none#hamedp71%3A%3A%F0%9F%87%AB%F0%9F%87%B7

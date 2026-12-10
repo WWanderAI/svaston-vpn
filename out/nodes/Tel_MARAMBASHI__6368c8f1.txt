@@ -1,0 +1,1 @@
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=farsnewsir.pages.dev&type=ws&allowInsecure=0&sni=farsnewsir.pages.dev#Tel@MARAMBASHI
