@@ -1,1 +1,0 @@
-vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=/?//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net#telegram

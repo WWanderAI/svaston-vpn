@@ -1,1 +1,0 @@
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@fi-sn.shelter-vpn.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&security=reality&sid=fd68f2d46eb72c06&sni=fi-sn.shelter-vpn.site&type=tcp#🪔94@oneclickvpnkeys

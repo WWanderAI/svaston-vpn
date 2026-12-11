@@ -1,1 +1,0 @@
-vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@78.135.73.190:443?security=tls&sni=direct-turkey.gamecenter-apple.info&alpn=http/1.1&fp=chrome&type=ws&host=direct-turkey.gamecenter-apple.info&path=/2PDrNF7CCXQrRUSXflJ1Mw3l#TR
