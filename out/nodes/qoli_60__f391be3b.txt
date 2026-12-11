@@ -1,1 +1,0 @@
-vless://83fa2b85-20ae-4905-ae8d-1f5487918612@crazy.nursatkurylys.kz:443?encryption=none&security=tls&sni=crazy.nursatkurylys.kz&fp=chrome&alpn=http%2F1.1&type=ws&host=crazy.nursatkurylys.kz&path=%2Fapi%2Fv4%2Ff9853951e81cad0a#qoli_60
