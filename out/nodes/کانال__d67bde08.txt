@@ -1,1 +1,0 @@
-vless://08053fe4-a01f-0028-a8fd-f1c3d9a302db@de2.tarnex.link:443?security=reality&encryption=none&pbk=Td6pxpk4V5hmDKU7_K0zV64VzUL1mEtI-F_6TCHNwjE&headerType=none&fp=chrome&type=tcp&sni=de.tarnex.link#کانال

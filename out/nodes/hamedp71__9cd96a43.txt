@@ -1,0 +1,1 @@
+vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AC

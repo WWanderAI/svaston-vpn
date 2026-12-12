@@ -1,1 +1,0 @@
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?path=/ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=data.plumstatic.com#@v2ray313

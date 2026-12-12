@@ -1,1 +1,0 @@
-vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@oracle.585456.xyz:443?path=/oracle-ws&security=tls&encryption=none&insecure=0&host=oracle.585456.xyz&fp=chrome&type=ws&allowInsecure=0&sni=oracle.585456.xyz#@ConfigV2RayNG

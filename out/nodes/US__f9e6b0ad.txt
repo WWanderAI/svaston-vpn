@@ -1,0 +1,1 @@
+vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@104.21.78.110:443?security=tls&type=ws&path=%2Foracle-ws&host=oracle.585456.xyz&sni=oracle.585456.xyz&fp=chrome#US

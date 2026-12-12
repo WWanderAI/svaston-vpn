@@ -1,0 +1,1 @@
+vless://bb58f698-5ae3-4ae7-97f8-c9712221a387@153.52.255.103:443?path=/api&security=tls&alpn=h2&encryption=none&insecure=0&host=aizen-app-w1-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=aizen-app-w1-production.up.railway.app#@UnboundWave🇳🇱
