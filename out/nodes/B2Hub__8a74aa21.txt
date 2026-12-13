@@ -1,1 +1,0 @@
-vless://be9c56f9-389c-4021-b544-2edcdbf5795d@169.128.68.20:443?security=reality&encryption=none&pbk=DtFc-JSUV9faxNHlVhYjNRhC9ZzCmoyG9NIMcoQea0c&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=nl1.kzn-vpn.ru&sid=b2f5ed6c720d96b4#@B2Hub

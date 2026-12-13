@@ -1,0 +1,1 @@
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@ger10.starmy.store:443?flow=xtls-rprx-vision&fp=edge&pbk=KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw&security=reality&sid=7a0120ca0e48b68d&sni=ger10.starmy.store&type=tcp#DE

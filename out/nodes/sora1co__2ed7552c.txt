@@ -1,1 +1,0 @@
-vless://cd07ae0d-f31d-4209-a0a4-d9d9cfcca1ad@167.82.64.64:443?host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&type=ws&sni=cdn.akamai.steamstatic.com&path=/&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&encryption=none&security=tls&insecure=0&allowInsecure=0#@sora1co

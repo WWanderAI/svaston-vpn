@@ -1,0 +1,1 @@
+vless://7e38bd8f-c4b6-49c4-8b53-4efb7055dce5@nl2.nfnpx.online:443?flow=xtls-rprx-vision&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&security=reality&sid=76fcb5564b425e62&sni=nl2.nfnpx.online&type=tcp#NL
