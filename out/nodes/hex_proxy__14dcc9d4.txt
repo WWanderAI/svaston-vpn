@@ -1,1 +1,0 @@
-vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.71:443?security=reality&encryption=none&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl-globalcdn.msemse.ru&sid=c68cb2aa8432aeb8#@hex_proxy

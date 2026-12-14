@@ -1,1 +1,0 @@
-vless://0d395568-76c1-4264-aa88-4b9d0bfacc25@brooded-plod.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=game.worldoftanks.com#Kansas

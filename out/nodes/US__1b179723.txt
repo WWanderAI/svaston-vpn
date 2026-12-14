@@ -1,0 +1,1 @@
+vless://50414e45-4c5f-5a45-5553-d68dfa1db853@141.193.213.124:443?path=/stream/PANEL_ZEUS/d68dfa1db853/loc-0&security=tls&encryption=none&host=0jz0ygexukzs.zeus-vmerdp.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=0jz0ygexukzs.zeus-vmerdp.workers.dev#US
