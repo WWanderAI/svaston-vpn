@@ -1,1 +1,0 @@
-vless://106a7dd1-8701-4016-82fb-eb75226390ff@static.akinveef.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=static.akinveef.top&fp=firefox&pbk=22mh2ko_6q43slzjf-njd9tmv9xeyma1p28pzetqowo&type=tcp&headerType=none#qoli_38
