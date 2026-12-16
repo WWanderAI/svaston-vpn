@@ -1,0 +1,1 @@
+vless://2ce00243-852e-4efb-88e6-3955bbb3b957@up6.lemontreejournal.art:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=up6.lemontreejournal.art&pbk=PA7rbht6SKwvUgysJka_ffHvVEzl4s4RPDO3uPeuLxc&sid=e12ed4adc5aee929&fp=chrome#@VPsave

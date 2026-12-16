@@ -1,1 +1,0 @@
-vless://c8cd6460-ca0d-4d73-875b-abf6e7cf436e@mild-wolf.nyc.boxd.sh:443?path=/api&security=tls&alpn=h2&encryption=none&insecure=0&host=mild-wolf.nyc.boxd.sh&fp=chrome&type=ws&allowInsecure=0&sni=mild-wolf.nyc.boxd.sh#@𝙑𝙀𝙂𝘼𝘼𝙎_𝙑𝙋𝙉🇺🇲

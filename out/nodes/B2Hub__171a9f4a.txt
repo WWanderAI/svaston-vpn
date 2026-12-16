@@ -1,1 +1,0 @@
-vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.198.0.244:443?security=reality&encryption=none&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=grpc&serviceName=grpc&sni=dl.google.com#@B2Hub
