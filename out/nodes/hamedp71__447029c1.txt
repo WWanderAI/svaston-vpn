@@ -1,1 +1,0 @@
-vless://43bcae0a-10a6-4003-8615-bd510f4215ba@fr-free.fastestrelay.com:443?fp=random&path=%2F700gvl-us-free&security=tls&sni=fr-free.fastestrelay.com&type=ws#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8

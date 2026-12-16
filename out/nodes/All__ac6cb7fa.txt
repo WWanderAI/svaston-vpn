@@ -1,0 +1,1 @@
+vless://4721f64ffe78862f3920b5b35c8f3d52@69.46.46.71:443?path=/ws/4721f64ffe78862f3920b5b35c8f3d52&security=tls&alpn=http/1.1&encryption=none&host=web-f1f020-4cf484-production.up.railway.app&fp=chrome&type=ws&sni=web-f1f020-4cf484-production.up.railway.app#All

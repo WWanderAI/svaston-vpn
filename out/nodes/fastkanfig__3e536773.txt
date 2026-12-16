@@ -1,0 +1,1 @@
+vless://bd433ebf-41a3-44e1-98d7-4d5006b93def@31.59.159.31:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#@fastkanfig
