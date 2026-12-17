@@ -1,1 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357?ed#Telegram---mehrosaboran&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d.nehtar.ru#@mehrosaboran

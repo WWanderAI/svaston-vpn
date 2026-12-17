@@ -1,0 +1,1 @@
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.145.15.34:443?security=reality&encryption=none&pbk=jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=nemicro504.gangtype.com&sid=f61b0a5407ee1ccb#@fastkanfig

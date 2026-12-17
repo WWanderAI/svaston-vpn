@@ -1,1 +1,0 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@a67a39g.us12.safetunn.shop:443?encryption=none&security=reality&sni=a67a39g.us12.safetunn.shop&fp=chrome&pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&sid=28b99a1914c6d218&type=grpc&authority=&serviceName=27275890f08a&mode=gun#a_0274
