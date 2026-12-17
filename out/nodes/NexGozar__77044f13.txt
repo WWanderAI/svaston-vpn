@@ -1,1 +1,0 @@
-vless://5ea929c2-7fd3-4cfd-ac72-ba42a2d44ed7@48.102.246.85:443?security=reality&encryption=none&pbk=p2EglrQp-8eb4DTjpQQmt7NDMV1nq6O4-gzEHuWSlik&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=watch.step2freedom.com&sid=1e58d6d449e22949#@NexGozar

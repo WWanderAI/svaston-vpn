@@ -1,1 +1,0 @@
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=upload.plumstatic.com#YFZ
