@@ -1,0 +1,1 @@
+vless://7a87ea64-2889-4a45-a94c-10633df85b5c@sanaeipanel.vudfaro.ir:443?security=reality&encryption=none&pbk=tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo&headerType=none&fp=chrome&spx=/GW1u3zBe9ApCf78&type=tcp&sni=aparat.com&sid=9678f70a3852#@v2ray_phoenix

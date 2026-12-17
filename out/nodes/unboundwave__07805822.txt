@@ -1,0 +1,1 @@
+vless://2f460353-0a43-4efa-b234-3451931e479f@104.18.32.47:443?path=/api/v1/status&security=tls&alpn=h2&encryption=none&insecure=0&host=candidate-res-deposit-incidents.trycloudflare.com&fp=chrome&type=ws&allowInsecure=0&sni=candidate-res-deposit-incidents.trycloudflare.com#unboundwave

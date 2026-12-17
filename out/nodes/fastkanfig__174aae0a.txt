@@ -1,0 +1,1 @@
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@50.7.176.65:443?encryption=none&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8&security=reality&sni=smart2.khinikadze.com&type=tcp#@fastkanfig

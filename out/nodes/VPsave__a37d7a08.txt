@@ -1,0 +1,1 @@
+vless://3cee11b7-3db6-46f6-9715-380fa84cda61@nln66.mobileemdad.top:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&security=reality&sid=377d&sni=delivery.mp.microsoft.com&type=tcp#@VPsave

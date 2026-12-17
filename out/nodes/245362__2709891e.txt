@@ -1,1 +1,0 @@
-vless://058cf952-988c-443b-848e-f6308572b67d@s47-rel.gamerskadeh.ir:443?security=tls&type=ws&headerType=&path=/hello-february-30508&host=s47-rel.gamerskadeh.ir&sni=s47-rel.gamerskadeh.ir&fp=#🇪🇸245362

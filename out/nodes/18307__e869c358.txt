@@ -1,0 +1,1 @@
+vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@188.114.98.0:443?path=/vless&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http/1.1&encryption=none&insecure=0&host=qqg.bsbb.cc&fp=chrome&type=ws&allowInsecure=0&sni=qqg.bsbb.cc#[18307]
