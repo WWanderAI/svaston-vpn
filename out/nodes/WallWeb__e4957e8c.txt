@@ -1,1 +1,0 @@
-vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev:443?path=/vless&security=tls&encryption=none&insecure=0&host=ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev#@WallWeb
