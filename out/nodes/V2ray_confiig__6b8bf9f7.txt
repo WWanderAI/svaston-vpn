@@ -1,0 +1,1 @@
+vless://1df60b27-cf63-4f5b-b948-c48889dfb7e8@Isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir:443?type=grpc&serviceName=V2ray_confiig&security=reality&pbk=9RpvfemALWZu1ezPXBZyqY9Waqv0lgRtXd0APFyUmn8&sid=5d90dd&fp=chrome&sni=www.techradar.com#@V2ray_confiig

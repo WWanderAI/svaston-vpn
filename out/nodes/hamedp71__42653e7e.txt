@@ -1,1 +1,0 @@
-vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&sid=24a3286fe092a0c5&type=tcp&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
