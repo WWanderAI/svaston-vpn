@@ -1,1 +1,0 @@
-vless://df1b2741-f059-4ef1-8de9-f7fec189153c@d13nis2ifyk18x.cloudfront.net:443?path=/ws-cf&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d13nis2ifyk18x.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d13nis2ifyk18x.cloudfront.net#🔵@chillguy_vpn

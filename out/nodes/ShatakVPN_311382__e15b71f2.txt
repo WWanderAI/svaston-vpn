@@ -1,0 +1,1 @@
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http/1.1&encryption=none&fp=edge&host=s677777.autokupol.ru&path=/api/v2/partner-ddg/&security=tls&sni=trx.tools&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20311382
