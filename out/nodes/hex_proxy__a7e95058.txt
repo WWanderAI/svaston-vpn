@@ -1,1 +1,0 @@
-vless://d426873c-fe90-455b-ac01-b60ab08d6648@13.143.217.5:443?security=reality&encryption=none&pbk=G2i-nsQgWiVf52tdCUV-G_VeuCJ3hggwDnTaEAgvg0Y&headerType=none&fp=chrome&type=tcp&sni=nl.wavostudio.com#@hex_proxy
