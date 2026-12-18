@@ -1,1 +1,0 @@
-vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&security=reality&sni=gm.omgcloud.ru&type=tcp#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA

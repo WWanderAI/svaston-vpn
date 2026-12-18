@@ -1,0 +1,1 @@
+vless://035751c7-260e-5884-aba8-9f50273e0830@82.25.63.64:443?flow=xtls-rprx-vision&security=reality&sni=www.univ-amu.fr&fp=chrome&pbk=jgDs6wm8w5FODCzLSawgKBkHSAyqUIf_mlKtOcij7zk&sid=b08d1e33#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F

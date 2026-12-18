@@ -1,0 +1,1 @@
+vless://212fe317-771e-458e-af13-7dd2ef11c1d8@ru.datanode-internal.net:443?security=reality&encryption=none&pbk=r6lN34m1nN-xQZ458j5NPD5xJ3_QBF2bGzY4KJEo4ic&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=openwrt.lan&sid=abbcd128#@Tarkshodeh

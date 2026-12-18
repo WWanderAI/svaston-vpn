@@ -1,0 +1,1 @@
+vless://aebe5a70-0ca3-46ce-8208-8b5bab1346ce@mybb.com:443?path=/&security=tls&encryption=none&insecure=0&host=rayan-007.nastaran.dpdns.org&type=ws&allowInsecure=0&sni=rayan-007.nastaran.dpdns.org#@ConfigV2RayNG
