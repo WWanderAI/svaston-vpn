@@ -1,1 +1,0 @@
-vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?mode=gun&security=reality&encryption=none&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&fp=chrome&type=grpc&serviceName=/v1/segment/9f3c1a7be04d2856/Tun|Fetch&sni=87.242.95.122&sid=1a90ff47cb2e6d08#@vasl_bashim
