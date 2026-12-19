@@ -1,0 +1,1 @@
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20630090

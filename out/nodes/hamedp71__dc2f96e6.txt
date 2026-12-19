@@ -1,1 +1,0 @@
-vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?security=reality&encryption=none&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=abcdef#hamedp71%3A%3A%F0%9F%87%A9%F0%9F%87%AA

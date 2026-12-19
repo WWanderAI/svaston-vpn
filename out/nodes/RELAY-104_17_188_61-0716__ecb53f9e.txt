@@ -1,0 +1,1 @@
+trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us01.node.qixi.best:443?security=tls&sni=us01.node.qixi.best&type=ws&path=/download&Host=us01.node.qixi.best#%F0%9F%8F%81RELAY-104.17.188.61-0716

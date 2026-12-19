@@ -1,1 +1,0 @@
-vless://167a7d61-fcba-44c9-b8cd-5e4c7fe5ad16@node.glad-tree.boxd.sh:443?path=/vless&security=tls&alpn=h2&encryption=none&insecure=0&host=node.glad-tree.boxd.sh&fp=chrome&type=ws&allowInsecure=0&sni=node.glad-tree.boxd.sh#@UnboundWave

@@ -1,1 +1,0 @@
-vless://bc1ad038-0df5-4bdc-b942-a8415570fbf9@gefast.truetunnel.xyz:443?security=reality&encryption=none&pbk=ZqN10cSeXVbT4yUI6TG-GsZuccFu086eaeUzYD1ewFc&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gefast.truetunnel.xyz&sid=90d0d4c1682fa8c2#MTMVPN-60

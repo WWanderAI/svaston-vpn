@@ -1,0 +1,1 @@
+vless://c1a633cd-c888-41af-9d0d-bec19d040fbc@trn19.mobileemdad.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=delivery.mp.microsoft.com&fp=chrome&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&sid=9ed2fa&type=tcp&headerType=none#Channel
