@@ -1,0 +1,1 @@
+vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&security=reality&sid=946d06b6b1377d54&sni=gateway.icloud.com&type=tcp#@fastkanfig

@@ -1,1 +1,0 @@
-vless://3a01987c-3c82-410f-aee8-73a839456dfe@104.252.89.250:443?security=reality&encryption=none&pbk=WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=48f26c013f#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20741199
