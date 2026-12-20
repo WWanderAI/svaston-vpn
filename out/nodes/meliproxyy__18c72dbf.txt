@@ -1,0 +1,1 @@
+vless://f87e8701-9fe5-7c3e-8f96-ec9d8f80740f@188.114.96.1:443?path=/ws&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=mom.modernstore3.ir&fp=chrome&type=ws&allowInsecure=0&sni=mom.modernstore3.ir#@meliproxyy
