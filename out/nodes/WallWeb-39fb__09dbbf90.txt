@@ -1,0 +1,1 @@
+vless://39fb741d-6d6f-404a-8d30-74a36bfb5fd6@wallweb-39fb-web-5686cfaf.hosted.cumin.dev:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-39fb-web-5686cfaf.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-39fb-web-5686cfaf.hosted.cumin.dev#WallWeb-39fb

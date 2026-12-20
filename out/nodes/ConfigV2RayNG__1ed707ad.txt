@@ -1,1 +1,0 @@
-vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?security=tls&encryption=none&insecure=0&host=worker3.cexop17836.workers.dev&fp=chrome&type=ws&allowInsecure=0#@ConfigV2RayNG
