@@ -1,0 +1,1 @@
+vless://73dbe1e5-35fd-4189-836a-dd8c453752db@ghosts-spasm.quick-cdn.net:443?encryption=none&security=tls&sni=ghosts-spasm.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&host=ghosts-spasm.quick-cdn.net&path=%2Fws#qoli_346

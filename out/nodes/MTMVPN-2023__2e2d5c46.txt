@@ -1,1 +1,0 @@
-vless://d394eddd-cbc3-4576-8f75-b40bde92d08e@188.114.98.198:443?path=/stream/DEVCOP/b40bde92d08e/loc-0?ed=2048&security=tls&encryption=none&insecure=0&host=guduz-tmvr.fggf2026.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=guduz-tmvr.fggf2026.workers.dev#MTMVPN-2023
