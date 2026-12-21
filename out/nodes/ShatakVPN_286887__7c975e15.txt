@@ -1,0 +1,1 @@
+vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?encryption=none&flow=xtls-rprx-vision&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20286887
