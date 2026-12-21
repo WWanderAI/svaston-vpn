@@ -1,0 +1,1 @@
+vless://bc591bd5-3fc9-9f3e-b194-939100000004@188.114.98.0:443?security=tls&type=ws&path=%2F&host=flow-turbo-727.deloy10120.workers.dev&alpn=http%2F1.1&sni=flow-turbo-727.deloy10120.workers.dev&fp=unsafe#CA
