@@ -1,1 +1,0 @@
-vless://5584c95b-847f-4bc9-a4ec-d45bce39242f@cloudp.myderevna.site:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudp.myderevna.site&fp=chrome&pbk=2MgInKO1Gt9GTr3iJBle_FlpBv2jrOFaeejPm34zlDI&sid=e22e&spx=%2F41a2868374fb96b&type=tcp&headerType=none#qoli_329

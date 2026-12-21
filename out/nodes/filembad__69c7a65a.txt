@@ -1,0 +1,1 @@
+vless://82c06003-87ae-505a-a220-6143b7c69511@185.21.9.36:443?security=reality&type=tcp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=239b7fef52c70ccb&pbk=uQNieUBVhaY0wPzkwba2wlKU-DtQwc1f34__nmR5iHU&encryption=none#@filembad
