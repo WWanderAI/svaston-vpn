@@ -1,1 +1,0 @@
-vless://546ad1da-b30c-4345-9362-90560cda2839@178.214.109.30:443?security=reality&encryption=none&pbk=B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=s4z21lap4a.mail.ru&sid=0ed870f4132c246b#MTMVPN-65

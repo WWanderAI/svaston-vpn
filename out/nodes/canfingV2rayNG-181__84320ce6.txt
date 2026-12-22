@@ -1,0 +1,1 @@
+vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?security=tls&encryption=none&insecure=0&host=1fckussrnb.2eudh6nc7l.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=1fckussrnb.2eudh6nc7l.workers.dev#canfingV2rayNG-181
