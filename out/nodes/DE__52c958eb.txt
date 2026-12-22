@@ -1,1 +1,0 @@
-vless://67455768-a343-4193-b132-99674fbcc225@2.26.54.230:443?security=reality&encryption=none&pbk=A8RKqh4Afnfpu9wZWz4qV_ywLx5FeaZ9goLd8UkFQ3A&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=coverde.pulsedvpn.ru&sid=0f6bb121f5383257#DE
