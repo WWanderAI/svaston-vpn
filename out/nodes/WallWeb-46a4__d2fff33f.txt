@@ -1,1 +1,0 @@
-vless://46a4e674-653f-42eb-b405-9f6b08d4ff72@wallweb-46a4.acq.lat:443?encryption=none&security=tls&sni=wallweb-46a4.acq.lat&fp=chrome&type=ws&host=wallweb-46a4.acq.lat&path=/vless#WallWeb-46a4

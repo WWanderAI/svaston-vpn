@@ -1,0 +1,1 @@
+vless://7cf8e1e5-6124-4953-bafb-75832b40abc0@tr.zweshop.ir:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=play.google.com&fp=chrome&pbk=E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A&sid=e254ee3a57dfab7d&type=tcp&headerType=none#Channel
