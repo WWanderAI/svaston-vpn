@@ -1,1 +1,0 @@
-vless://adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6@64fcdag.nl28.hopnode.icu:443?security=reality&type=grpc&mode=gun&serviceName=320cf91358c1&packetEncoding=xudp&sni=64fcdag.nl28.hopnode.icu&fp=firefox&sid=b562c58e1a4c8839&pbk=Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY&encryption=none#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
