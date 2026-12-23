@@ -1,1 +1,0 @@
-vless://9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2@fin5.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fin5.starmy.store&fp=edge&pbk=R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg&sid=4ea7e74904da4c0f&spx=%2F&type=tcp&headerType=none#q_461
