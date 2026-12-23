@@ -1,1 +1,0 @@
-vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?fp=random&path=%2F&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&security=reality&sid=bec997b2f7&sni=www.oracle.com&type=tcp#US

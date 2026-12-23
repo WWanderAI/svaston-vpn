@@ -1,1 +1,0 @@
-vless://3bbc98cb-46b1-4441-9d55-02a100000020@188.114.98.0:443?security=tls&type=ws&path=%2Fsync&host=cf-smart-354.pnihastam7021.workers.dev&alpn=http%2F1.1&sni=cf-smart-354.pnihastam7021.workers.dev&fp=chrome#CA
