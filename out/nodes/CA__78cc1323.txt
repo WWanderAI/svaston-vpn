@@ -1,0 +1,1 @@
+vless://7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72@15.175.80.35:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dfoex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6&alpn=http%2F1.1&sni=aws75-bc96.ir-learn.com&fp=chrome&encryption=none#CA

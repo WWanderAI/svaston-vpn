@@ -1,0 +1,1 @@
+vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@109.224.231.4:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#@WallWeb
