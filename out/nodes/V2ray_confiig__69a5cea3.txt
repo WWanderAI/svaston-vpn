@@ -1,1 +1,0 @@
-vless://a6ec1f2a-7c88-4723-88b1-0e452e883887@aizen-app-production.up.railway.app:443?encryption=none&security=tls&sni=aizen-app-production.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&host=aizen-app-production.up.railway.app&path=/stream/111d159c-2819-47d0-945e-4df366c7af0d?ed=2560#@V2ray_confiig

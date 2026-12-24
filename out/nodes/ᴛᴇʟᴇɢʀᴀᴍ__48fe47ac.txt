@@ -1,1 +1,0 @@
-vless://a8b1d666-d3ba-4b17-90c4-ba7514c74f78@162.159.250.246:443?security=tls&type=ws&path=/xiron&host=xstack.mahanfixe.workers.dev&packetEncoding=xudp&sni=xstack.mahanfixe.workers.dev&fp=chrome#ᴛᴇʟᴇɢʀᴀᴍ
