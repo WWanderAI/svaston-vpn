@@ -1,0 +1,1 @@
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@bda232g.us11.lindqvist.icu:443?type=grpc&security=reality&fp=firefox&pbk=IEaCdxDirFdXWjwxU5OsJOzrwnl3HhXy8TLdBNHVgAE&sid=4ea103ddcf461fd2&sni=bda232g.us11.lindqvist.icu&serviceName=10c4f86a76ae&spx=/#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F

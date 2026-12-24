@@ -9,7 +9,34 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: meliproxyy__2b63f1b6
+- name: JP__1a4765b5
+  server: 103.137.215.121
+  port: 443
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  server-name: www.apple.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+- name: leviconfigs_-15__c2d81465
+  server: 104.16.80.73
+  port: 443
+  type: vless
+  uuid: 03707fb7-0990-440f-88f6-b0e0f7242a38
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: de-new.ariyuz.org
+  skip-cert-verify: false
+  ws-opts:
+    path: /?TELEGRAM-leviconfigs?ed=512
+    headers:
+      Host: 104.16.80.73
+- name: GB__2b63f1b6
   server: 104.164.82.74
   port: 443
   type: vless
@@ -21,18 +48,63 @@ proxies:
   skip-cert-verify: false
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: NexGozar__ca22b656
-  server: 121.127.34.133
+- name: VPNine1__6b6aa238
+  server: 104.19.192.41
   port: 443
   type: vless
-  uuid: 4b0f681b-16c7-449e-a9f3-e2fda6690633
+  uuid: 507753ba-d5f4-4f42-94f1-050b3400410f
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: god.god-3490e3.workers.dev
+  skip-cert-verify: false
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: god.god-3490e3.workers.dev
+- name: q_009__c0034b6e
+  server: 104.21.0.87
+  port: 443
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: jp3.yohototo.top
+  skip-cert-verify: false
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: NL__5eb0b508
+  server: 13.141.37.243
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  flow: ''
+  network: grpc
+  tls: true
+  server-name: 717252g.nl8.h1clayd.click
+  skip-cert-verify: false
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: hamedp71__164e78ad
+  server: 130.12.242.106
+  port: 443
+  type: vless
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  server-name: addons.mozilla.org
+  server-name: deepl.com
   skip-cert-verify: false
   reality-opts:
-    public-key: QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
 - name: PL__3d487afa
   server: 144.31.5.74
   port: 443
@@ -45,183 +117,8 @@ proxies:
   skip-cert-verify: false
   reality-opts:
     public-key: bcyEv1CJt6exOyN9Mk1NnVxkMTbDVWFOMoqNRwIT3As
-- name: hopev2ray_ں_ژ__07ca0602
-  server: 150.241.87.52
-  port: 443
-  type: vless
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: pl.galacticworld.online
-  skip-cert-verify: false
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-- name: US_VLESS_minovpnch_2_fast__63ead76e
-  server: 151.101.66.219
-  port: 443
-  type: vless
-  uuid: 04747bf6-6f98-4334-8d64-09f9c6ca6d09
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: speedtest.net
-  skip-cert-verify: false
-  ws-opts:
-    path: /?ed=1024
-    headers:
-      Host: youupdated.com
-- name: q_089__17b9777b
-  server: 155.254.35.151
-  port: 443
-  type: vless
-  uuid: 52e7885a-48e3-49cf-9dbc-c6eccffcdb6b
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: dl.google.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: VcDy9P0ADqhnoVqFH2g4TpcsLMqGt_IxkOhlY-e2zDU
-- name: GB__eda66651
-  server: 161.97.160.224
-  port: 443
-  type: vless
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  udp: true
-  flow: xtls-rprx-vision
-  network: raw
-  tls: true
-  server-name: passport.yandex.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-- name: ں_ں_ھ__20d376be
-  server: 170.62.194.102
-  port: 443
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: anytype.io
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-- name: ں_ں__30f3c87b
-  server: 172.64.153.105
-  port: 443
-  type: vless
-  uuid: 6fc36cfc-561f-4544-9a0e-7c732c478500
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: us.vipserver14.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: us.vipserver14.workers.dev
-- name: q_126__7412d572
-  server: 172.67.217.240
-  port: 443
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: jp3.yohototo.top
-  skip-cert-verify: false
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: ں_ں_249711__da91de28
-  server: 176.126.122.121
-  port: 443
-  type: vless
-  uuid: 6075a465-3bbf-4b05-9cbc-e5af884bc4ea
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: play.google.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-- name: v2ray313__4d548a9b
-  server: 185.121.179.122
-  port: 443
-  type: vless
-  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: de.stream-node6.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
-- name: prrofile_purple__fc0e171a
-  server: 188.114.97.6
-  port: 443
-  type: vless
-  uuid: 495c7195-85b8-498a-bf20-2ea9ce9175b5
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: snip.edgeoneai.cc.cd
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: snip.edgeoneai.cc.cd
-- name: hamedp71__4c0a2c89
-  server: 188.114.99.0
-  port: 443
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: jp3.yohototo.top
-  skip-cert-verify: false
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: SC_VLESS_beshkan_1_medium__9dc83025
-  server: 196.196.148.85
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  flow: ''
-  tls: true
-  server-name: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-- name: leviconfigs_ںھگ-10__8555a695
-  server: 199.232.78.159
-  port: 443
-  type: vless
-  uuid: e0454af2-6fe9-4983-a55d-05e1da202602
-  udp: true
-  flow: ''
-  network: ws
-  tls: true
-  server-name: ssl.fastly.com
-  skip-cert-verify: false
-  ws-opts:
-    path: /?TELEGRAM-leviconfigs?ed=512
-    headers:
-      Host: lsjaoijji.global.ssl.fastly.neT.
-- name: prrofile_purple__6f067b60
-  server: 199.232.78.159
+- name: prrofile_purple__67f66af0
+  server: 146.75.59.186
   port: 443
   type: vless
   uuid: d1cafeeb-2861-4d1e-a462-38f16442f5b2
@@ -235,71 +132,118 @@ proxies:
     path: /
     headers:
       Host: copy_az_channel_NUFiLTER_i.global.ssl.fastly.net.
-- name: â_ï_ڈâ_چ_ں__df32a873
-  server: 199.232.78.159
+- name: filembad__7bcb4db9
+  server: 15.156.106.238
   port: 443
   type: vless
-  uuid: d15cce83-9de9-4e37-98bc-ea5a8882f213
+  uuid: ae83a528-5150-4079-9b9e-18535d734563
   udp: true
   flow: ''
   network: ws
   tls: true
-  server-name: default.ssl.fastly.net
+  server-name: aws84-ebde.ir-learn.com
+  skip-cert-verify: false
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=46laxft0q05f4jinicodi4dyu2fozjjxs3wict4rlbrw8e7z0nhihz9r9vi6a75s
+    headers:
+      Host: aws84-ebde.ir-learn.com
+- name: q_089__17b9777b
+  server: 155.254.35.151
+  port: 443
+  type: vless
+  uuid: 52e7885a-48e3-49cf-9dbc-c6eccffcdb6b
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  server-name: dl.google.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: VcDy9P0ADqhnoVqFH2g4TpcsLMqGt_IxkOhlY-e2zDU
+- name: hamedp71__30c98f35
+  server: 158.101.151.157
+  port: 443
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  server-name: www.microsoft.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+- name: t_me_ConfigFori__393deaa2
+  server: 162.159.42.163
+  port: 443
+  type: vless
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: t1s1.rittbo.kdns.fr
   skip-cert-verify: false
   ws-opts:
     path: /
     headers:
-      Host: Appxdn.global.ssl.fastly.net
-- name: US__df7a1dd3
-  server: 207.244.243.12
+      Host: t1s1.rittbo.kdns.fr
+- name: node__93cb5182
+  server: 170.62.194.101
   port: 443
   type: vless
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  udp: true
-  flow: xtls-rprx-vision
-  network: raw
-  tls: true
-  server-name: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-- name: i10VPNâپµ__4b78b0fe
-  server: 212.2.36.103
-  port: 443
-  type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  server-name: aa4de5t.se-p1.hopnode.icu
+  server-name: anytype.io
   skip-cert-verify: false
   reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-- name: PL__9b03bd21
-  server: 212.2.39.52
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+- name: leviconfigs_-9__a76f543d
+  server: 172.66.44.97
   port: 443
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: 83afd88f-200f-4d89-bfc7-66eff160c1d8
   udp: true
   flow: ''
+  network: ws
   tls: true
-  server-name: 8d3887t.nl25.h1clayd.shop
+  server-name: josni.hoyes.cloudns.ch
   skip-cert-verify: false
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-- name: ShatakVPN_780277__6c124df4
-  server: 23.237.192.18
+  ws-opts:
+    path: /sg-melbi#TELEGRAM-leviconfigs_leviconfigs?ed=512
+    headers:
+      Host: josni.hoyes.cloudns.ch
+- name: 139876__be669bbf
+  server: 173.245.49.157
   port: 443
   type: vless
-  uuid: 252f7811-d86f-4dc2-97e0-83d3172ef4b8
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
   udp: true
-  flow: xtls-rprx-vision
+  flow: ''
+  network: ws
   tls: true
-  server-name: edge-us2.mystatic-cdn.ru
+  server-name: rubifen.adaspoloandco.com
   skip-cert-verify: false
-  reality-opts:
-    public-key: NvvQrD-Febpqip-6DM7al1RrjlwMzlEJzxCjtlgcu3Y
-- name: filembad__aa2bd580
+  ws-opts:
+    path: /GOrbEh
+    headers:
+      Host: rubifen.adaspoloandco.com
+- name: leviconfigs_-25__e7de5e53
+  server: 188.114.97.6
+  port: 443
+  type: vless
+  uuid: cf39fab0-bb85-42cb-9945-2ad69d78e575
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: rubifen.adaspoloandco.com
+  skip-cert-verify: false
+  ws-opts:
+    path: /GOrbEh#TELEGRAM-leviconfigs?ed=2048
+    headers:
+      Host: rubifen.adaspoloandco.com
+- name: hamedp71__aa2bd580
   server: 3635cct.nl20.h1clayd.shop
   port: 443
   type: vless
@@ -311,17 +255,22 @@ proxies:
   skip-cert-verify: false
   reality-opts:
     public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-- name: vless_45_130_125_66_443__b13b0c9b
-  server: 45.130.125.66
+- name: hamedp71__8c56c7bf
+  server: 45.86.158.235
   port: 443
   type: vless
-  uuid: d98c757d-2be3-49ff-8b9f-76ffdc924a61
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   flow: ''
+  network: grpc
   tls: true
-  server-name: 45.130.125.66
+  server-name: 717252g.nl8.h1clayd.click
   skip-cert-verify: false
-- name: ں_µ_chillguy_vpn__32f335fe
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- name: chillguy_vpn__32f335fe
   server: 45.86.61.133
   port: 443
   type: vless
@@ -333,239 +282,295 @@ proxies:
   skip-cert-verify: false
   reality-opts:
     public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
-- name: hopev2ray_ں_ژ__f42f38e4
-  server: 47.253.226.114
+- name: NexGozar__7841f2bd
+  server: 47.251.25.74
   port: 443
   type: vless
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  uuid: 18805ff3-b420-45de-af18-93be14024ae8
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  server-name: www.cloudflare.com
+  server-name: www.amazon.com
   skip-cert-verify: false
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: NexGozar__f8266fa2
-  server: 48.102.167.68
+    public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
+- name: hamedp71__5ce34355
+  server: 4cbbbbt.nl28.kettlemoor.icu
   port: 443
   type: vless
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: www.asus.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-- name: hamedp71__7734334b
-  server: 52ca57t.fi25.corvelin.icu
-  port: 443
-  type: vless
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
   udp: true
   flow: ''
   tls: true
-  server-name: 52ca57t.fi25.corvelin.icu
+  server-name: 4cbbbbt.nl28.kettlemoor.icu
   skip-cert-verify: false
   reality-opts:
-    public-key: 5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4
-- name: NOFILTERING2__bceaa979
-  server: 77.83.247.149
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+- name: NL_VLESS_orange_vpns_1_fast__2a36a174
+  server: 55661dt.nl26.hopnode.icu
   port: 443
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
-  flow: xtls-rprx-vision
+  flow: ''
   tls: true
-  server-name: www.cloudflare.com
+  server-name: 55661dt.nl26.hopnode.icu
   skip-cert-verify: false
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-- name: hamedp71__8d9e1ae5
-  server: 9a7c6ct.msk5.hopnode.icu
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+- name: US_VLESS_ehsawn8_1_fast__abde06ff
+  server: 69.46.46.71
   port: 443
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  server-name: 9a7c6ct.msk5.hopnode.icu
-  skip-cert-verify: false
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-- name: filembad__721bd9b7
-  server: aws6-f425.ir-learn.com
-  port: 443
-  type: vless
-  uuid: 3c974951-90ec-42e5-bfac-a4ca8925899f
+  uuid: d4c7937b83242588878da7ab7eb1e9a8
   udp: true
   flow: ''
   network: ws
   tls: true
-  server-name: aws6-f425.ir-learn.com
+  server-name: core-166442-d9f37e-production.up.railway.app
   skip-cert-verify: false
   ws-opts:
-    path: /Cpanel/Api/Logs/key=v3ujlzsz2vb010jeiuonwb32yfjsnwva5zxgqtg86kti8lgv402oxioly2ns0ova
+    path: /ws/d4c7937b83242588878da7ab7eb1e9a8
     headers:
-      Host: aws6-f425.ir-learn.com
-- name: All__766bcbdc
-  server: sawyers-debrief.sports-streams.org
+      Host: core-166442-d9f37e-production.up.railway.app
+- name: q_364__059e6f8a
+  server: 72.56.41.129
   port: 443
   type: vless
-  uuid: c26ad11c-958d-427c-a027-89fbe073e84c
+  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
   udp: true
   flow: xtls-rprx-vision
   tls: true
-  server-name: play.google.com
+  server-name: usa4.nfnpx.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+- name: All__60221cb7
+  server: 87.120.252.67
+  port: 443
+  type: vless
+  uuid: a5446e31-6370-42cc-b6d4-44698f57acf5
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  server-name: game.worldoftanks.com
   skip-cert-verify: false
   reality-opts:
     public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-- name: XX_VLESS_iranproxypro_4_fast__d94c227d
-  server: www.speedtest.net
+- name: NexGozar__4034a280
+  server: 9.247.23.209
   port: 443
   type: vless
-  uuid: 6dbbbdfa-7368-4124-a224-f32f40fe9f89
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  server-name: mother-earth.fyi
+  skip-cert-verify: false
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: filembad__a35b225a
+  server: 98.89.14.169
+  port: 443
+  type: vless
+  uuid: 684b4a1c-8c5d-4ef1-9f26-6a0e590de6f6
   udp: true
   flow: ''
   network: ws
   tls: true
-  server-name: vip.hackers855.sbs
+  server-name: aws62-3802.ir-learn.com
+  skip-cert-verify: false
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=rm5y0m8pcllujh5rhtyr17anvv0lny9cqadgy4chzjlqyqdp58c7u9k92yrdz1db
+    headers:
+      Host: 98.89.14.169
+- name: hamedp71__c7f0468c
+  server: bda232g.us11.lindqvist.icu
+  port: 443
+  type: vless
+  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
+  udp: true
+  flow: ''
+  network: grpc
+  tls: true
+  server-name: bda232g.us11.lindqvist.icu
+  skip-cert-verify: false
+  reality-opts:
+    public-key: IEaCdxDirFdXWjwxU5OsJOzrwnl3HhXy8TLdBNHVgAE
+  grpc-opts:
+    grpc-service-name: 10c4f86a76ae
+- name: Tarkshodeh__7fa7eac6
+  server: c-1.mrcloudi.ir
+  port: 443
+  type: vless
+  uuid: c26fe2f0-5c69-001F-8a1a-bf116ceb9215
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: jsv-p-us1.donick.ir
+  skip-cert-verify: false
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: c-1.mrcloudi.ir
+- name: US_VLESS_iranvipnet_2_fast__2d59c8bc
+  server: hajlab.ucdavis.edu
+  port: 443
+  type: vless
+  uuid: Telegram-VPNCUSTOMIZE
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: hajlab.ucdavis.edu
+  skip-cert-verify: false
+  ws-opts:
+    path: /@VPNCUSTOMIZE-----@VPNCUSTOMIZE-----@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE---@VPNCUSTOMIZE?ed=2560
+    headers:
+      Host: 6.fidsxss16x.ir
+- name: US-_VPNine1__c16baedc
+  server: ipwhitfast2.kingmna.com
+  port: 443
+  type: vless
+  uuid: dbef876c-26cd-4bf9-87a6-377cf9c1751e
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: office.net
   skip-cert-verify: false
   ws-opts:
     path: /
     headers:
-      Host: vip.hackers855.sbs
-- name: TEL_Father_vpn__04cc85f3
+      Host: geeermx.global.ssl.fastly.net
+- name: Tarkshodeh__dac52411
+  server: rs2.univesalsrv.com
+  port: 443
+  type: vless
+  uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
+  udp: true
+  flow: ''
+  network: grpc
+  tls: true
+  server-name: rs2.univesalsrv.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: tL16MVY08r-7YDXb1_gxuBBWInpSFp97ZLJ_ax3R2iE
+  grpc-opts:
+    grpc-service-name: media.v1.ObjectService
+- name: CxrolVPN__c0559ff5
+  server: www.speedtest.net
+  port: 443
+  type: vless
+  uuid: 81caa837-c213-4731-a02e-662380ad1e2f
+  udp: true
+  flow: ''
+  network: ws
+  tls: true
+  server-name: cxrolvpn.freev2-edb.workers.dev
+  skip-cert-verify: false
+  ws-opts:
+    path: /VeJJ5MwyXaAbhkV8?ed=2560
+    headers:
+      Host: cxrolvpn.freev2-edb.workers.dev
+- name: RELAY-104_18_152_229-1140__454714a2
+  server: 104.18.152.229
+  port: 443
+  type: trojan
+  password: humanity
+  udp: true
+  ws-opts:
+    path: /assignment
+    headers:
+      Host: 104.18.152.229
+- name: trojan_188_114_97_6_443__c2ef099a
   server: 188.114.97.6
   port: 443
   type: trojan
-  password: mitivpn
+  password: humanity
   udp: true
-  ws-opts:
-    path: /ed=mitivpn
-    headers:
-      Host: s1.mitivpn.de.ssl.global.fastly.com.iranpoems.ir
-- name: RELAY-23_227_38_11-0750__fd886af0
-  server: 23.227.38.11
-  port: 443
-  type: trojan
-  password: b17fa17d-13a0-4e8a-a398-8e549ea8b208
-  udp: true
-  ws-opts:
-    path: /argox-tr
-    headers:
-      Host: 23.227.38.11
-- name: Nexus_Panell__0594e7db
-  server: 31.76.102.62
-  port: 443
-  type: trojan
-  password: cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5
-  udp: true
-- name: US-64_186_231_175-0946__4ed00c86
-  server: 64.186.231.175
-  port: 443
-  type: trojan
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 64.186.231.175
-- name: configV2rayNG_US__8e389637
-  server: dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev
-  port: 443
-  type: trojan
-  password: LcICDcp%21jD9TFV%24NbH
-  udp: true
-  ws-opts:
-    path: /tr/pg4wM48V9O859nmqsJg22EOFKN4S570y?ed=2560
-    headers:
-      Host: dl2uf-ivdezilz3e86rk18.hhvt37tjm2xbosql5hxogn-y.workers.dev
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - AUTO
-  - meliproxyy__2b63f1b6
-  - NexGozar__ca22b656
+  - JP__1a4765b5
+  - leviconfigs_-15__c2d81465
+  - GB__2b63f1b6
+  - VPNine1__6b6aa238
+  - q_009__c0034b6e
+  - NL__5eb0b508
+  - hamedp71__164e78ad
   - PL__3d487afa
-  - hopev2ray_ں_ژ__07ca0602
-  - US_VLESS_minovpnch_2_fast__63ead76e
+  - prrofile_purple__67f66af0
+  - filembad__7bcb4db9
   - q_089__17b9777b
-  - GB__eda66651
-  - ں_ں_ھ__20d376be
-  - ں_ں__30f3c87b
-  - q_126__7412d572
-  - ں_ں_249711__da91de28
-  - v2ray313__4d548a9b
-  - prrofile_purple__fc0e171a
-  - hamedp71__4c0a2c89
-  - SC_VLESS_beshkan_1_medium__9dc83025
-  - leviconfigs_ںھگ-10__8555a695
-  - prrofile_purple__6f067b60
-  - â_ï_ڈâ_چ_ں__df32a873
-  - US__df7a1dd3
-  - i10VPNâپµ__4b78b0fe
-  - PL__9b03bd21
-  - ShatakVPN_780277__6c124df4
-  - filembad__aa2bd580
-  - vless_45_130_125_66_443__b13b0c9b
-  - ں_µ_chillguy_vpn__32f335fe
-  - hopev2ray_ں_ژ__f42f38e4
-  - NexGozar__f8266fa2
-  - hamedp71__7734334b
-  - NOFILTERING2__bceaa979
-  - hamedp71__8d9e1ae5
-  - filembad__721bd9b7
-  - All__766bcbdc
-  - XX_VLESS_iranproxypro_4_fast__d94c227d
-  - TEL_Father_vpn__04cc85f3
-  - RELAY-23_227_38_11-0750__fd886af0
-  - Nexus_Panell__0594e7db
-  - US-64_186_231_175-0946__4ed00c86
-  - configV2rayNG_US__8e389637
+  - hamedp71__30c98f35
+  - t_me_ConfigFori__393deaa2
+  - node__93cb5182
+  - leviconfigs_-9__a76f543d
+  - 139876__be669bbf
+  - leviconfigs_-25__e7de5e53
+  - hamedp71__aa2bd580
+  - hamedp71__8c56c7bf
+  - chillguy_vpn__32f335fe
+  - NexGozar__7841f2bd
+  - hamedp71__5ce34355
+  - NL_VLESS_orange_vpns_1_fast__2a36a174
+  - US_VLESS_ehsawn8_1_fast__abde06ff
+  - q_364__059e6f8a
+  - All__60221cb7
+  - NexGozar__4034a280
+  - filembad__a35b225a
+  - hamedp71__c7f0468c
+  - Tarkshodeh__7fa7eac6
+  - US_VLESS_iranvipnet_2_fast__2d59c8bc
+  - US-_VPNine1__c16baedc
+  - Tarkshodeh__dac52411
+  - CxrolVPN__c0559ff5
+  - RELAY-104_18_152_229-1140__454714a2
+  - trojan_188_114_97_6_443__c2ef099a
   - DIRECT
 - name: AUTO
   type: url-test
   proxies:
-  - meliproxyy__2b63f1b6
-  - NexGozar__ca22b656
+  - JP__1a4765b5
+  - leviconfigs_-15__c2d81465
+  - GB__2b63f1b6
+  - VPNine1__6b6aa238
+  - q_009__c0034b6e
+  - NL__5eb0b508
+  - hamedp71__164e78ad
   - PL__3d487afa
-  - hopev2ray_ں_ژ__07ca0602
-  - US_VLESS_minovpnch_2_fast__63ead76e
+  - prrofile_purple__67f66af0
+  - filembad__7bcb4db9
   - q_089__17b9777b
-  - GB__eda66651
-  - ں_ں_ھ__20d376be
-  - ں_ں__30f3c87b
-  - q_126__7412d572
-  - ں_ں_249711__da91de28
-  - v2ray313__4d548a9b
-  - prrofile_purple__fc0e171a
-  - hamedp71__4c0a2c89
-  - SC_VLESS_beshkan_1_medium__9dc83025
-  - leviconfigs_ںھگ-10__8555a695
-  - prrofile_purple__6f067b60
-  - â_ï_ڈâ_چ_ں__df32a873
-  - US__df7a1dd3
-  - i10VPNâپµ__4b78b0fe
-  - PL__9b03bd21
-  - ShatakVPN_780277__6c124df4
-  - filembad__aa2bd580
-  - vless_45_130_125_66_443__b13b0c9b
-  - ں_µ_chillguy_vpn__32f335fe
-  - hopev2ray_ں_ژ__f42f38e4
-  - NexGozar__f8266fa2
-  - hamedp71__7734334b
-  - NOFILTERING2__bceaa979
-  - hamedp71__8d9e1ae5
-  - filembad__721bd9b7
-  - All__766bcbdc
-  - XX_VLESS_iranproxypro_4_fast__d94c227d
-  - TEL_Father_vpn__04cc85f3
-  - RELAY-23_227_38_11-0750__fd886af0
-  - Nexus_Panell__0594e7db
-  - US-64_186_231_175-0946__4ed00c86
-  - configV2rayNG_US__8e389637
+  - hamedp71__30c98f35
+  - t_me_ConfigFori__393deaa2
+  - node__93cb5182
+  - leviconfigs_-9__a76f543d
+  - 139876__be669bbf
+  - leviconfigs_-25__e7de5e53
+  - hamedp71__aa2bd580
+  - hamedp71__8c56c7bf
+  - chillguy_vpn__32f335fe
+  - NexGozar__7841f2bd
+  - hamedp71__5ce34355
+  - NL_VLESS_orange_vpns_1_fast__2a36a174
+  - US_VLESS_ehsawn8_1_fast__abde06ff
+  - q_364__059e6f8a
+  - All__60221cb7
+  - NexGozar__4034a280
+  - filembad__a35b225a
+  - hamedp71__c7f0468c
+  - Tarkshodeh__7fa7eac6
+  - US_VLESS_iranvipnet_2_fast__2d59c8bc
+  - US-_VPNine1__c16baedc
+  - Tarkshodeh__dac52411
+  - CxrolVPN__c0559ff5
+  - RELAY-104_18_152_229-1140__454714a2
+  - trojan_188_114_97_6_443__c2ef099a
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50

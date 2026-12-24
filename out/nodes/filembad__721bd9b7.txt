@@ -1,1 +1,0 @@
-vless://3c974951-90ec-42e5-bfac-a4ca8925899f@aws6-f425.ir-learn.com:443?path=/Cpanel/Api/Logs/key=v3ujlzsz2vb010jeiuonwb32yfjsnwva5zxgqtg86kti8lgv402oxioly2ns0ova&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws6-f425.ir-learn.com#@filembad
