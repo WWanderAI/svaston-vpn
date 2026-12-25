@@ -1,1 +1,0 @@
-vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@104.25.140.242:443?&security=tls&fp=chrome&sni=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev&type=ws&headerType=none&host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev&path=%2Fef76a487a3a6a1fb%3Fed%3D2560#DE
