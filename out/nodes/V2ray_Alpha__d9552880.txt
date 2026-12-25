@@ -1,1 +1,0 @@
-vless://39934ef3-de9f-479f-870e-17a5bb1d6080@aws20-a6b4.ir-learn.com:443?path=/Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws20-a6b4.ir-learn.com#@V2ray_Alpha♦️
