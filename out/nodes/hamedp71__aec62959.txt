@@ -1,1 +1,0 @@
-vless://2fd63417-41cd-49a4-837f-19b897ac218f@d3c3bdt.de38.lindqvist.icu:443?encryption=none&security=reality&sni=d3c3bdt.de38.lindqvist.icu&fp=firefox&pbk=OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg&sid=9c2e0554927f104f&type=tcp&headerType=none#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
