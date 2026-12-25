@@ -1,0 +1,1 @@
+vless://2b58d99c-ed1d-1033-7e7f-59f13b8218db@my-app-8mpd.go.altare.global:443?encryption=none&security=tls&sni=my-app-8mpd.go.altare.global&fp=chrome&alpn=http/1.1&type=ws&host=my-app-8mpd.go.altare.global&path=/ws/2b58d99c-ed1d-1033-7e7f-59f13b8218db#[24592]
