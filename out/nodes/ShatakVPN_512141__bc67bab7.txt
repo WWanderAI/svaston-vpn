@@ -1,0 +1,1 @@
+vless://b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4@40.180.36.153:443?encryption=none&security=tls&sni=aws32-6220.ir-learn.com&alpn=http/1.1&insecure=0&allowInsecure=0&type=ws&path=/Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20512141
