@@ -1,1 +1,0 @@
-vless://9e447387-9824-4e06-8ae9-f4d8c8bd9fe7@16.8.9.3:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=nYxRHXyZIZaZrKJvXPLGgN1tk2Xdjq7C9mFHMAIUTXQ&sid=0b65f810089fdb11#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
