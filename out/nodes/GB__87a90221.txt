@@ -1,1 +1,0 @@
-vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?security=reality&type=raw&sni=smart-api28.maxcdn.cx&fp=firefox&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&encryption=none#GB

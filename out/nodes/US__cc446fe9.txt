@@ -1,1 +1,0 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#US

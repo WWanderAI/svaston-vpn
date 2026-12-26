@@ -1,1 +1,0 @@
-vless://d667b167-9fb1-46b9-a1fc-0893028bc8da@79.182.72.100:443?fp=firefox&mode=auto&path=/6f05d6ead046&pbk=H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8&security=reality&sid=c03a3603d7c73b68&sni=5852aax.pl7.fernpath.top&type=xhttp#PL

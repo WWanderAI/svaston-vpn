@@ -1,0 +1,1 @@
+vless://b538377e-c372-414d-bd02-becfed21852f@185.16.110.71:443?fp=chrome&headerType=none&host=shazam.wbciran.com&path=/jpyBT7v&security=tls&sni=shazam.wbciran.com&type=ws#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5

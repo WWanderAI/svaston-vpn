@@ -1,1 +1,0 @@
-vless://bb2af53a-8a2a-4466-bcf4-7e7de11b8381@mtn001.chaghooosazi.shop:443?path=/xMKyVeMwq7FLS5oNsuc&security=tls&encryption=none&alpn=http/1.1&host=mtnasl001.chaghooosazi.shop&type=ws&sni=mtnasl001.chaghooosazi.shop#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20%40mrvpn1403%20%232%20%5Bfast%5D
