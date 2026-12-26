@@ -1,1 +1,0 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.187.57:443?fp=chrome&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#SG

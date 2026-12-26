@@ -1,1 +1,0 @@
-vless://59e7dd31-ef37-4f8c-a7cc-9467d83bbb11@13.63.18.7:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dfis8zcra0fnu0urb8glrwyc3iy497t988kmwb88priskyc78jdoenk6vym2duk1e&alpn=http%2F1.1&sni=aws11-9f19.ir-learn.com&fp=chrome#hamedp71%3A%3A%F0%9F%87%B8%F0%9F%87%AA
