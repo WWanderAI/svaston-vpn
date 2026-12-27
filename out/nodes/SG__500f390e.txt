@@ -1,1 +1,0 @@
-vless://89900e62-0bb3-410e-991f-73001837294c@38.127.216.82:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&packetEncoding=xudp&pbk=1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI&security=reality&sid=13f0524036c12fc7&sni=www.ubuntu.com&type=tcp#SG

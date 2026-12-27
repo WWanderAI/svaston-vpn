@@ -1,1 +1,0 @@
-vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?security=tls&encryption=none&sni=aws12-4383.ir-learn.com&alpn=http%2f1.1&fp=chrome&type=ws&path=%2fCpanel%2fApi%2fLogs%2fkey%3dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39#hamedp71%3A%3A%F0%9F%87%A8%F0%9F%87%A6
