@@ -1,1 +1,0 @@
-vless://61e35d06-e0a2-4088-bc62-cd0433cc3ff1@130.78.31.143:443?security=reality&encryption=none&pbk=43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl2.wlvpn.store#@NexGozar
