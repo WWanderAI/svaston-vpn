@@ -1,0 +1,1 @@
+vless://df8e499f-c469-4b96-b230-6d205b6281b7@79.141.172.225:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ&sid=6520e95e18259743&sni=www.ubuntu.com#вҡЎ10

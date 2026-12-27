@@ -1,1 +1,0 @@
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=/trojan-cf&Host=proxy.csctvawtfagent.com#@VPsave

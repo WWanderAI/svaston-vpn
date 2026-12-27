@@ -1,77 +1,78 @@
 {
-  "generated_at": "2026-12-27T02:56:51.523224+00:00",
+  "generated_at": "2026-12-27T09:39:03.692329+00:00",
   "source": "manual:fresh_nodes.txt (40 supplied configs)",
-  "total": 36,
+  "total": 33,
   "protocols": {
-    "vless": 35,
-    "trojan": 1
+    "vless": 33
   },
   "scan": {
     "oldest_id": 0,
     "dead": {
-      "('vless', '188.114.97.6', '443', '03790b11-e3d9-4966-859b-4e524bb04645', 'tcp')": 1,
-      "('vless', '177.3.214.49', '443', 'eb61cd28-3131-412d-9948-68c79f178815', 'tcp')": 1,
-      "('vless', 'bdc5a0t.lt4.h1clayd.click', '443', '891f0db1-7a8c-40b5-9c47-39f540e12c64', 'tcp')": 1,
-      "('vless', '139.28.98.115', '443', 'a74099c6-2d46-42f7-b117-cc7ffaf09e63', 'tcp')": 1,
-      "('vless', '195.206.235.114', '443', 'e3a5bf36-5607-4fc7-bd56-a11d335e204b', 'grpc')": 1,
-      "('vless', '13.141.51.2', '443', 'cda0862a-0f87-4be9-8ed8-1d0c9e382839', 'tcp')": 1,
-      "('vless', '104.16.6.70', '443', '30693e15-1014-443b-88dd-1232b55a06b6', 'ws')": 1,
-      "('trojan', 'proxy.csctvawtfagent.com', '443', 'SvCfTrojanbcdd0a945ddc', 'ws')": 1,
-      "('vless', 'rs2.univesalsrv.com', '443', '2f35965a-9a9b-45fd-ba32-987296dfb6be', 'grpc')": 1,
-      "('vless', 'cf.0sm.com', '443', '54a84681-99f5-4cff-b42a-832746b0877d', 'ws')": 1,
-      "('vless', '80.47.13.96', '443', '16cabb49-682e-47da-b569-480be47dcb82', 'tcp')": 1,
-      "('vless', '187.54.12.120', '443', 'cee8abed-00ea-4c12-a93b-5cd907caed89', 'tcp')": 1,
-      "('vless', 'aizen-panel-production.up.railway.app', '443', 'c35e60e2-cb99-462d-84d0-9ef99f3808b4', 'ws')": 1,
-      "('vless', '212.46.33.90', '443', '71091100-c6ed-41fa-84ac-acf7ff9eeb7f', 'tcp')": 1,
-      "('vless', '208.103.161.5', '443', 'd042a74a-c305-4eec-a89f-39a348022c92', 'ws')": 1,
-      "('vless', '153.56.228.241', '443', '2d0e52a0-2600-46a2-9b98-14ac868ce341', 'tcp')": 1,
-      "('vless', '172.66.47.130', '443', 'e8b87dd9-cc8f-407c-a1f3-a564009fe6ee', 'ws')": 1,
-      "('vless', 'wwww.qarvian.ir', '443', '37857ebf-94bb-49a0-8ab9-548e64e57311', 'ws')": 1,
-      "('vless', '104.17.31.117', '443', '54a84681-99f5-4cff-b42a-832746b0877d', 'ws')": 1,
-      "('vless', '151.101.56.7', '443', 'd2299018-601d-488e-afd6-8f55b3f7439f', 'ws')": 1,
-      "('vless', 'icook.tw', '443', '54a84681-99f5-4cff-b42a-832746b0877d', 'ws')": 1
+      "('vless', 'b555a3t.de17.dunmore.icu', '443', '891f0db1-7a8c-40b5-9c47-39f540e12c64', 'tcp')": 1,
+      "('vless', '104.18.26.90', '443', 'c4edb87e-8544-4fa4-bd1c-b0cda9a34b46', 'tcp')": 1,
+      "('vless', '104.18.9.55', '443', '54a84681-99f5-4cff-b42a-832746b0877d', 'ws')": 1,
+      "('vless', '79.182.72.98', '443', '63752397-93b6-4508-960e-d02af372e220', 'tcp')": 1,
+      "('vless', 'bg4.univesalsrv.com', '443', '2f35965a-9a9b-45fd-ba32-987296dfb6be', 'grpc')": 1,
+      "('vless', '130.94.36.68', '443', '1e95ba10-cae4-4ecc-b8c9-f170fb71e401', 'tcp')": 1,
+      "('vless', '188.164.248.18', '443', '54a84681-99f5-4cff-b42a-832746b0877d', 'ws')": 1,
+      "('vless', '195.123.221.36', '443', '81cd8b38-b317-486b-a69c-2f826a37554e', 'tcp')": 1,
+      "('vless', '130.78.31.143', '443', '61e35d06-e0a2-4088-bc62-cd0433cc3ff1', 'tcp')": 1,
+      "('vless', '40.180.36.153', '443', 'b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4', 'ws')": 1,
+      "('vless', 'aws29-7363.ir-learn.com', '443', '83c0cc10-b3d8-4480-9800-4de3cdffa8fa', 'ws')": 1,
+      "('vless', 'aws13-e282.ir-learn.com', '443', '80e679e1-36ba-4f0d-a0b6-6f14674e18ef', 'ws')": 1,
+      "('vless', '188.114.97.6', '443', '0f0b7f69-78e1-4e9e-8b35-0986444613e4', 'ws')": 1,
+      "('vless', '13.141.37.245', '443', 'cda0862a-0f87-4be9-8ed8-1d0c9e382839', 'grpc')": 1,
+      "('vless', '187.55.160.194', '443', 'd86e6fda-e519-46ab-98eb-9ff9a9da5984', 'tcp')": 1,
+      "('vless', '177.202.94.2', '443', '3835ddf1-0858-47f9-9bf4-38e6b9db5aa2', 'tcp')": 1,
+      "('vless', 'cli3056.tr2-bk6.wcloud.su', '443', '3736a333-65ab-4d59-a7c8-6f2023b4c930', 'tcp')": 1,
+      "('vless', '203.227.191.97', '443', 'a816c16c-e49c-4504-b57c-8b984ba79c65', 'tcp')": 1,
+      "('vless', '13.63.224.148', '443', '39934ef3-de9f-479f-870e-17a5bb1d6080', 'ws')": 1,
+      "('vless', 'aws32-6220.ir-learn.com', '443', 'b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4', 'ws')": 1,
+      "('vless', '188.114.97.6', '443', 'fdc48be3-a615-41ac-8bd1-ed844c931048', 'ws')": 1,
+      "('vless', '130.12.242.106', '443', 'bc058e69-0444-4c7b-98da-bd67f0b143da', 'tcp')": 1,
+      "('vless', '217.69.174.175', '443', 'cda0862a-0f87-4be9-8ed8-1d0c9e382839', 'tcp')": 1
     }
   },
   "warnings": [
-    "автопроверка: отброшено негодных нод (нет host/port): 3",
-    "manual list published as supplied; tunnel probe passed 15/36 from the runner"
+    "автопроверка: отброшено негодных нод (нет host/port): 5",
+    "manual list published as supplied; tunnel probe passed 10/33 from the runner"
   ],
   "public_feeds": [],
-  "candidate_total": 36,
+  "candidate_total": 33,
   "liveness": {
-    "checked": 36,
-    "alive": 22,
-    "verified": 15,
-    "high_latency": 7,
-    "no_response": 14,
+    "checked": 33,
+    "alive": 21,
+    "verified": 10,
+    "high_latency": 11,
+    "no_response": 12,
     "unknown": 0,
     "max_latency_ms": 800,
     "relative_margin_ms": 600,
-    "best_latency_ms": 167,
-    "effective_latency_limit_ms": 767,
-    "median_latency_ms": 657,
+    "best_latency_ms": 253,
+    "effective_latency_limit_ms": 800,
+    "median_latency_ms": 832,
     "dropped": 0,
     "newly_dead": 0,
     "suspect_protos": [],
-    "dead_tracked": 21,
+    "dead_tracked": 23,
     "probe_methods": {
       "xray_protocols": "full_https_through_socks",
       "hysteria2": "full_https_through_official_client"
     },
-    "candidates": 36,
-    "manual_published": 36,
-    "manual_tunnel_passed": 15
+    "candidates": 33,
+    "manual_published": 33,
+    "manual_tunnel_passed": 10
   },
   "validation": {
     "ok": true,
     "errors": [],
     "warnings": [],
     "counts": {
-      "nodes": 36,
-      "sub_uris": 36,
-      "node_files": 36,
-      "singbox_outbounds": 36,
-      "clash_proxies": 36
+      "nodes": 33,
+      "sub_uris": 33,
+      "node_files": 33,
+      "singbox_outbounds": 33,
+      "clash_proxies": 33
     }
   }
 }
