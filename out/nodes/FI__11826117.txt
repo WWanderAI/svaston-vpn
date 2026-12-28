@@ -1,0 +1,1 @@
+vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@31.76.240.239:443?flow=xtls-rprx-vision&security=reality&sni=ivelora.embercascade.org&fp=firefox&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&encryption=none&type=tcp#FI

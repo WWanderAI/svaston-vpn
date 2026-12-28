@@ -1,1 +1,0 @@
-vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&fp=chrome#@fastkanfig

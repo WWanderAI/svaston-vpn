@@ -1,0 +1,1 @@
+vless://b6f7fa06-b61d-4041-9cfe-e4312ca7ef0a@62.83.161.77:443?security=reality&sni=k7m4x9p.app-data-bridge.com&fp=chrome&pbk=rJcrUUnemk0lXJzd4lopBWv3jbtI4e46DP1wVn5ZSk4&sid=df9c48da89a5e67a&type=grpc&serviceName=grpc#@fastkanfig

@@ -1,0 +1,1 @@
+vless://b6728c51-d783-4d25-9590-435bd6c50e1d@45.91.52.139:443?security=reality&encryption=none&pbk=WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ru1-selfsni-node.nekopass.ru&sid=157d7339554b3988#@Nexus_Panell
