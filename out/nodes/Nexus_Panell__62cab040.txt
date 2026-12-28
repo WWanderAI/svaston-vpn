@@ -1,0 +1,1 @@
+vless://c1ad2dde-a10b-408c-a099-b0d6c4f8e1e2@3.164.159.113:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d14jyezfrcyf60.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d14jyezfrcyf60.cloudfront.net#@Nexus_Panell
