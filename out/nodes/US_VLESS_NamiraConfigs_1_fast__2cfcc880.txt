@@ -1,0 +1,1 @@
+vless://288ef73b-3490-487a-a59a-f872908bde96@zelvox.up.railway.app:443?security=tls&type=ws&path=/stream/289e698e-ba46-42e9-a8e2-4e06490368d2%3Fed%3D2560&host=jinx-production-96436bcd.up.railway.app&sni=jinx-production-96436bcd.up.railway.app&fp=firefox&alpn=http/1.1#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20%40NamiraConfigs%20%231%20%5Bfast%5D

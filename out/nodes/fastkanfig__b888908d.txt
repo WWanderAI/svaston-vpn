@@ -1,0 +1,1 @@
+vless://bae16667-5349-0062-be39-a13a04f142b2@193.223.106.58:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=n-fla.moodweb.top&pbk=BGidL-XmC2KkfcZti7Yj2v7UTSJjkKEbVT1EnmtIPlQ&sid=b3c4d5e6&fp=chrome&spx=/#@fastkanfig
