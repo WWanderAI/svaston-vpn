@@ -1,1 +1,0 @@
-vless://72f10005-8849-4072-b081-db3258c1350f@188.114.97.3:443?path=/fp=chrome&security=tls&encryption=none&host=xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev&type=ws&allowInsecure=0&sni=xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev#[27358]

@@ -1,0 +1,1 @@
+vless://3e622f73-d655-4d71-911a-d8b9b2a57e98@104.21.66.69:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=god.vahidedr.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=god.vahidedr.workers.dev#@ConfigV2RayNG
