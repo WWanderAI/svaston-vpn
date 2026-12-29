@@ -1,0 +1,1 @@
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?path=/ws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=sparkling-gadabout.quick-cdn.net#@monix_shop8

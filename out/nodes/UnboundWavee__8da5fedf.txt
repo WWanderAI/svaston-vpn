@@ -1,0 +1,1 @@
+vless://c35e60e2-cb99-462d-84d0-9ef99f3808b4@aizen-panel-production.up.railway.app:443?path=/stream/1ef3def6-064f-4eb8-9624-7dd6f29dff72?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=aizen-panel-production.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=aizen-panel-production.up.railway.app#UnboundWavee🇺🇲
