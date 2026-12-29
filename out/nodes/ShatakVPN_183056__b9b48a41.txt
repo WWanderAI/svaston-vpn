@@ -1,0 +1,1 @@
+vless://cc86a20a-0eb2-433c-bb2c-a4bf0bf4b2d8@45.43.75.165:443?allowInsecure=1&flow=xtls-rprx-vision&fp=chrome&pbk=H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig&security=reality&sid=f5bb54654868998e&sni=www.ubuntu.com&type=tcp#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20183056

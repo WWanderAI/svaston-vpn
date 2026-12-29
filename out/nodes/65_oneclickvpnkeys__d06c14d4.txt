@@ -1,1 +1,0 @@
-vless://351955cd-fcd8-437a-85fa-1e8f223aa662@46.28.64.160:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg&security=reality&sid=532e18d89700dc9b&sni=www.ubuntu.com&type=tcp#⛸️65@oneclickvpnkeys
