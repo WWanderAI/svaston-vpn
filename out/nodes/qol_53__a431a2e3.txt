@@ -1,1 +1,0 @@
-vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?encryption=none&security=tls&sni=aws93-89e0.ir-learn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dtb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc#qol_53

@@ -1,0 +1,1 @@
+vless://7a9f0a33-72d4-4aa9-9bf2-d1f7698600bd@60ff28x.uk1.hopnode.icu:443?encryption=none&type=xhttp&security=reality&sni=60ff28x.uk1.hopnode.icu&pbk=EM3TFxHQDvtfqGvIu6kb2wbeS80v3Q3lPbWumxcy4Tw&sid=dca16da5e86cdf99&fp=chrome&spx=/&path=/&mode=auto#GB
