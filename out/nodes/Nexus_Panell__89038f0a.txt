@@ -1,1 +1,0 @@
-vless://2beff321-b4f8-43f9-ad90-a78833749406@98.142.251.115:443?security=reality&encryption=none&pbk=ZvC8yC7lAmp7WPwUhcy6LLauM8O-gMmUpBh6kJQO8QA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=f7f234377cf6af72#@Nexus_Panell

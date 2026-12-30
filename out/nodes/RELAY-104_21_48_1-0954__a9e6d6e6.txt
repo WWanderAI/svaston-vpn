@@ -1,0 +1,1 @@
+trojan://a8fce442-ae9a-4cc1-a0cc-20308ff0a0db@104.21.48.1:443?security=tls&sni=1g.890699.xyZ&type=ws&path=/lXENb74xF4ylXngZ&Host=1g.890699.xyZ#%F0%9F%8F%81RELAY-104.21.48.1-0954

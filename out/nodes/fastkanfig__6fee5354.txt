@@ -1,1 +1,0 @@
-vless://f91feaa2-03a8-423f-8f94-e3c3d76e84b7@50.7.177.236:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=mods.archive-d.org&fp=chrome&pbk=f1abp5mvSQEky1TRPAdT4qUBingMHaCjpN6ORyN_tXs&sid=cbdc60f7dbab1d0e#@fastkanfig
