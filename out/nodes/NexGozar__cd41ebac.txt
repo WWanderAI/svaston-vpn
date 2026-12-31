@@ -1,1 +1,0 @@
-vless://2f760737-2ca5-4ad3-8881-8cbf7f285e70@31.76.240.243:443?security=reality&encryption=none&pbk=GgDVXWgb8cfOPlhlDjdXqfYVK5bKJzFhw4J2XIULvDw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=jovarra.embercascade.org#@NexGozar

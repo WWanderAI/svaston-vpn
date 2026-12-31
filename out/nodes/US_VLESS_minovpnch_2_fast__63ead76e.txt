@@ -1,1 +1,0 @@
-vless://04747bf6-6f98-4334-8d64-09f9c6ca6d09@151.101.66.219:443?path=/%3Fed%3D1024&security=tls&encryption=none&alpn=h2%2Chttp/1.1&host=youupdated.com&fp=firefox&type=ws&sni=speedtest.net#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20%40minovpnch%20%232%20%5Bfast%5D

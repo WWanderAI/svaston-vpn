@@ -1,0 +1,1 @@
+vless://a5173bc9-af65-4f61-a534-54f752d954b7@amberglen.hobbybroken.com:443?security=reality&encryption=none&pbk=EFrNG0fJo82fl7fPUwIFe1cKTAjaIGAi3lV6KIoJDUI&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=amberglen.hobbybroken.com&sid=21cb5f8856266625#@monix_shop8
