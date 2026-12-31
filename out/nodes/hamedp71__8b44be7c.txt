@@ -1,1 +1,0 @@
-vless://81c00a21-0f6f-4de0-949c-2a119f7f1635@13.33.53.42:443?type=ws&security=tls&sni=wet.edgesim.site&fp=chrome&alpn=http%2F1.1&host=wet.edgesim.site&path=%2F&encryption=none&allowInsecure=0&insecure=0#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
