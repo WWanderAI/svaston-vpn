@@ -1,0 +1,1 @@
+vless://1b785976-847c-4791-8413-e30684d9ce5f@171.22.183.136:443?type=grpc&security=reality&encryption=none&sni=wechat.com&fp=chrome&pbk=SJ1ii_tkV2NwfZr3H9DKX6jetCZlZwwtSzGUIpBHEgg&sid=dc5380f5e6e0624b&serviceName=grpc&mode=gun#@fastkanfig
