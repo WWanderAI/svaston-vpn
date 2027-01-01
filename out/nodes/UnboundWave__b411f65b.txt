@@ -1,1 +1,0 @@
-vless://7b13dd68-32ad-46f6-8f44-a5d9fdeac871@myweb-production-b72f1c6b.up.railway.app:443?path=/api/v2/telemetry/socket/5fba21f9-3eb5-4425-a646-e156ef9e1df2?ed=2560&security=tls&alpn=h2&encryption=none&insecure=0&host=myweb-production-b72f1c6b.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=myweb-production-b72f1c6b.up.railway.app#@UnboundWave🇳🇱

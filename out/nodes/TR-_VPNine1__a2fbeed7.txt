@@ -1,1 +1,0 @@
-vless://823cd1e4-52c6-523a-a7fa-d8bef2632dfa@194.135.34.12:443?security=reality&encryption=none&pbk=Vw-itbcarlyNZSp46YUDzEb9bH8NlqqeAcPn0LclrVM&fp=chrome&spx=/&type=grpc&sni=media.kadrsevera.ru&sid=2294b27a302641a0&authority=Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#🇹🇷TR-🚀@VPNine1

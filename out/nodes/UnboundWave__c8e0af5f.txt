@@ -1,1 +1,0 @@
-vless://4c14bbc1-180f-410e-a84d-e147115ce080@aizen-app-production-e7b5b7e4.up.railway.app:443?path=/api/v2/telemetry/stream/37c8418e-125a-472e-8696-b53297a2dbfd?ed=2560&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=aizen-app-production-e7b5b7e4.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=aizen-app-production-e7b5b7e4.up.railway.app#@UnboundWave
