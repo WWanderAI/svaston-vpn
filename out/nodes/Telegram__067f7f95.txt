@@ -1,0 +1,1 @@
+vless://eab7ba22-54cc-4d8a-984d-0d055eb62819@sr7.qevnora.site:443?security=reality&encryption=none&pbk=t5dTj3Sk5wZkAJGqzdG2xZID-LqOxzHhdck2oqGd5mw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=g7.qevnora.site&sid=833b825b75344057&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Telegram

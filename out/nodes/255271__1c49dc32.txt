@@ -1,1 +1,0 @@
-vless://609a47ff-ca65-4600-bc39-3f7c6a13827c@node4.helishot.info:443?encryption=none&security=reality&type=tcp&headerType=none&sni=lifand.ir&fp=chrome&pbk=gqKCe4oTBM1A6T2kMzCOE1VZNg-6XhEVgtnOTm4X2QE&sid=bccdbc0e4dea02ad#🇮🇷255271

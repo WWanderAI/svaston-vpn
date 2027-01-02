@@ -1,1 +1,0 @@
-vless://741d7d35-e349-4760-9f80-a54de667fe14@nhl.com:443?security=tls&type=ws&path=%2Fed&host=viip.abbaas.net&alpn=http%2F1.1&sni=viip.abbaas.net&fp=chrome&encryption=none#GB

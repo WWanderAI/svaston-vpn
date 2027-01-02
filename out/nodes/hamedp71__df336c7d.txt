@@ -1,1 +1,0 @@
-vless://ba479063-7734-48fa-aa0a-1e3a622bbe9b@adheres-scruple.quick-cdn.net:443?alpn=http/1.1&fp=chrome&host=adheres-scruple.quick-cdn.net&path=/ws&security=tls&sni=adheres-scruple.quick-cdn.net&type=ws#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F

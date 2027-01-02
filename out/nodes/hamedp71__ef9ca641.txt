@@ -1,1 +1,0 @@
-vless://de992a29-f171-457c-9ef3-ee6c74c55097@96.62.214.20:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&packet-encoding=xudp&path=/&pbk=D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA&security=reality&sid=4c9c63a5f4c30175&sni=www.ubuntu.com&type=tcp#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
