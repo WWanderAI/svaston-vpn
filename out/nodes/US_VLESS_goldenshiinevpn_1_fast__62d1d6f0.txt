@@ -1,1 +1,0 @@
-vless://376b9861-2fc6-4647-959c-18185cd9c95a@104.31.16.36:443?path=/fflsws&security=tls&encryption=none&host=lmn1701789842450.lmn66.sbs&type=ws&sni=wrk1701790178919.lmn66.sbs#%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20%40goldenshiinevpn%20%231%20%5Bfast%5D

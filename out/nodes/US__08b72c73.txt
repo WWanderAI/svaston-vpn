@@ -1,1 +1,0 @@
-vless://ba5a9aff-f007-4c36-b4d5-86c80102981c@151.101.193.242:443?security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&host=barbered-mattocks.video-streams.org&path=%2Fws#US

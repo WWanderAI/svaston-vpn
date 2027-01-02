@@ -1,0 +1,1 @@
+vless://05618594-885a-4c9d-91f2-39e3c59a597d@23.238.36.72:443?security=reality&encryption=none&pbk=bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=6b15fd7d569bef61#US

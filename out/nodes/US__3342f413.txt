@@ -1,1 +1,0 @@
-vless://d2f54800-2f9d-47e8-b358-823db05b6fb4@38.180.90.30:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU&security=reality&sid=1f0edd3675488f96&sni=www.ubuntu.com&type=tcp#US
